@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Привет! Я iKrut0nardo 👋</h1>
   <p><strong>Web · Automation · iOS · Digital Design</strong></p>
-  <p> <a hred="https://ikrut0nardo.github.io/forma-portfolio/"></a></p>
+  <p> <a href="https://ikrut0nardo.github.io/forma-portfolio/"></a></p>
   <p>Разрабатываю сайты и цифровые инструменты, автоматизирую процессы и экспериментирую с мобильными приложениями.</p>
   <a href="https://ikrut0nardo.github.io/dzen/"><img src="https://img.shields.io/badge/Live%20project-DZEN-d4ff62?style=for-the-badge&labelColor=171820" alt="DZEN live"></a>
   <a href="https://t.me/iKrut0nardo"><img src="https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
