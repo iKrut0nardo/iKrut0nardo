@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Привет! Я iKrut0nardo 👋</h1>
+  <h1>Привет!👋</h1>
   <p><strong>Web · Automation · iOS · Digital Design</strong></p>
   <p>Разрабатываю сайты и цифровые инструменты, автоматизирую процессы и экспериментирую с мобильными приложениями.</p>
   <a href="https://ikrut0nardo.github.io/forma-portfolio/"><img src="https://img.shields.io/badge/Портфолио-Открыть%20сайт-d4ff62?style=for-the-badge&labelColor=171820" alt="Portfolio live"></a>
