@@ -1,8 +1,8 @@
 <div align="center">
   <h1>Привет! Я iKrut0nardo 👋</h1>
   <p><strong>Web · Automation · iOS · Digital Design</strong></p>
-  <a href="https://ikrut0nardo.github.io/forma-portfolio/"></a>
   <p>Разрабатываю сайты и цифровые инструменты, автоматизирую процессы и экспериментирую с мобильными приложениями.</p>
+  <a href="https://ikrut0nardo.github.io/forma-portfolio/"><img src="https://img.shields.io/badge/Портфолио-Открыть%20сайт-d4ff62?style=for-the-badge&labelColor=171820" alt="Portfolio live"></a>
   <a href="https://ikrut0nardo.github.io/dzen/"><img src="https://img.shields.io/badge/Live%20project-DZEN-d4ff62?style=for-the-badge&labelColor=171820" alt="DZEN live"></a>
   <a href="https://t.me/iKrut0nardo"><img src="https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
 </div>
@@ -13,6 +13,7 @@
 
 | Проект | Описание | Технологии |
 |---|---|---|
+| [Portfolio](https://github.com/iKrut0nardo/forma-portfolio) · [Открыть сайт ↗](https://ikrut0nardo.github.io/forma-portfolio/) | Личное портфолио с проектами, направлением работы и контактами | HTML · CSS · JavaScript |
 | [DZEN](https://github.com/iKrut0nardo/dzen) · [Открыть сайт ↗](https://ikrut0nardo.github.io/dzen/) | Сайт парикмахерской студии: каталог услуг, подбор ухода, форма записи и админ-панель | HTML · CSS · JavaScript |
 | [Pamytniki](https://github.com/iKrut0nardo/Pamytniki) · [Открыть сайт ↗](https://ikrut0nardo.github.io/Pamytniki/) | Сайт мастерской «Память и К» в Кобрине: каталог памятников, материалы, услуги и контакты | HTML · CSS · JavaScript |
 | [booking_bot](https://github.com/iKrut0nardo/booking_bot) | Telegram-бот для записи клиентов на консультации и услуги | Python |
