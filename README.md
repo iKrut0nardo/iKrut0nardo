@@ -4,7 +4,7 @@
   <p>Разрабатываю сайты и цифровые инструменты, автоматизирую процессы и экспериментирую с мобильными приложениями.</p>
   <a href="https://ikrut0nardo.github.io/forma-portfolio/"><img src="https://img.shields.io/badge/Портфолио-Открыть%20сайт-d4ff62?style=for-the-badge&labelColor=171820" alt="Portfolio live"></a>
   <a href="https://ikrut0nardo.github.io/dzen/"><img src="https://img.shields.io/badge/Live%20project-DZEN-d4ff62?style=for-the-badge&labelColor=171820" alt="DZEN live"></a>
-  <a href="https://t.me/iKrut0nardo"><img src="https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="https://t.me/sn0wroot"><img src="https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
 </div>
 
 ---
@@ -42,7 +42,7 @@
 
 ## Контакты
 
-- Telegram: [@iKrut0nardo](https://t.me/iKrut0nardo)
+- Telegram: [@sn0wroot](https://t.me/sn0wroot
 - GitHub: [github.com/iKrut0nardo](https://github.com/iKrut0nardo)
 
 <div align="center"><sub>Открыт к интересным проектам и сотрудничеству.</sub></div>
