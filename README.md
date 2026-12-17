@@ -5,7 +5,7 @@
   <p><strong>Дизайн · Сайты · Цифровые решения</strong></p>
   <p>Помогаю малому бизнесу и частным клиентам с визуальными материалами и простыми digital-инструментами.</p>
 
-  <a href="https://t.me/YOUR_TELEGRAM_USERNAME"><img src="https://img.shields.io/badge/Telegram-связаться-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="https://t.me/iKrut0nardo"><img src="https://img.shields.io/badge/Telegram-связаться-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="https://github.com/iKrut0nardo"><img src="https://img.shields.io/badge/GitHub-профиль-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </div>
 
@@ -58,7 +58,7 @@
 
 Если у вас есть задача по дизайну, сайту или автоматизации — напишите, обсудим детали.
 
-- **Telegram:** [@YOUR_TELEGRAM_USERNAME](https://t.me/iKrut0nardo)
+- **Telegram:** [@iKrut0nardo](https://t.me/iKrut0nardo)
 - **GitHub:** [iKrut0nardo](https://github.com/iKrut0nardo)
 
 ---
