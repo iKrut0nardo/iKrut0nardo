@@ -1,68 +1,45 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Digital design and web solutions" width="100%">
-
   <h1>Привет! Я iKrut0nardo 👋</h1>
-  <p><strong>Дизайн · Сайты · Цифровые решения</strong></p>
-  <p>Помогаю малому бизнесу и частным клиентам с визуальными материалами и простыми digital-инструментами.</p>
-
-  <a href="https://t.me/iKrut0nardo"><img src="https://img.shields.io/badge/Telegram-связаться-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-  <a href="https://github.com/iKrut0nardo"><img src="https://img.shields.io/badge/GitHub-профиль-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <p><strong>Web · Automation · iOS · Digital Design</strong></p>
+  <p>Разрабатываю сайты и цифровые инструменты, автоматизирую процессы и экспериментирую с мобильными приложениями.</p>
+  <a href="https://ikrut0nardo.github.io/dzen/"><img src="https://img.shields.io/badge/Live%20project-DZEN-d4ff62?style=for-the-badge&labelColor=171820" alt="DZEN live"></a>
+  <a href="https://t.me/iKrut0nardo"><img src="https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
 </div>
 
 ---
 
-## Чем могу быть полезен
+## Избранные проекты
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎨 Дизайн и оформление</h3>
-      - Посты и сторис для соцсетей<br>
-      - Афиши, баннеры и рекламные макеты<br>
-      - Прайсы, меню и каталоги услуг<br>
-      - Карточки товаров и инфографика<br>
-      - Приглашения и поздравительные материалы
-    </td>
-    <td width="50%" valign="top">
-      <h3>💻 Сайты и digital</h3>
-      - Сайты-визитки и landing page<br>
-      - Электронные визитки<br>
-      - QR-меню и страницы услуг<br>
-      - Формы сбора заявок<br>
-      - Telegram-боты и простая автоматизация
-    </td>
-  </tr>
-</table>
+| Проект | Описание | Технологии |
+|---|---|---|
+| [DZEN](https://github.com/iKrut0nardo/dzen) · [Открыть сайт ↗](https://ikrut0nardo.github.io/dzen/) | Сайт парикмахерской студии: каталог услуг, подбор ухода, форма записи и админ-панель | HTML · CSS · JavaScript |
+| [booking_bot](https://github.com/iKrut0nardo/booking_bot) | Telegram-бот для записи клиентов на консультации и услуги | Python |
+| [Schedule](https://github.com/iKrut0nardo/Schedule) | iOS-приложение расписания для студентов БрГТУ. Work in progress | Swift |
+| [LOCcounter](https://github.com/iKrut0nardo/LOCcounter) | Репозиторий с C#-скриптами и утилитами | C# |
+| [BRSTU_PO](https://github.com/iKrut0nardo/BRSTU_PO) | Учебные лабораторные работы, организованные по семестрам | Учебные проекты |
 
-## Технологии и инструменты
+## Направления
+
+- **Web development:** адаптивные сайты, лендинги, страницы услуг.
+- **Automation:** Telegram-боты и инструменты для упрощения рутинных задач.
+- **iOS development:** изучение и разработка приложений на Swift.
+- **Digital design:** визуальные материалы для сайтов и социальных сетей.
+
+## Технологии
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift">
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C%23">
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
 </p>
 
-## Избранные проекты
+## Контакты
 
-> Здесь будут появляться реальные проекты и демонстрационные работы. Учебные и концептуальные проекты отмечаются отдельно.
+- Telegram: [@iKrut0nardo](https://t.me/iKrut0nardo)
+- GitHub: [github.com/iKrut0nardo](https://github.com/iKrut0nardo)
 
-| Проект | Описание | Статус |
-|---|---|---|
-| **FORMA — Digital Studio** | Сайт-портфолио с услугами дизайна и digital-разработки | В разработке |
-| **Telegram Booking Bot** | Бот для записи клиентов на услуги и консультации | В разработке |
-
-## Как связаться
-
-Если у вас есть задача по дизайну, сайту или автоматизации — напишите, обсудим детали.
-
-- **Telegram:** [@iKrut0nardo](https://t.me/iKrut0nardo)
-- **GitHub:** [iKrut0nardo](https://github.com/iKrut0nardo)
-
----
-
-<div align="center">
-  <sub>Открыт к интересным проектам и сотрудничеству · © 2026</sub>
-</div>
+<div align="center"><sub>Открыт к интересным проектам и сотрудничеству.</sub></div>
