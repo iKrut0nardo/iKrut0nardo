@@ -13,6 +13,7 @@
 | Проект | Описание | Технологии |
 |---|---|---|
 | [DZEN](https://github.com/iKrut0nardo/dzen) · [Открыть сайт ↗](https://ikrut0nardo.github.io/dzen/) | Сайт парикмахерской студии: каталог услуг, подбор ухода, форма записи и админ-панель | HTML · CSS · JavaScript |
+| [Pamytniki](https://github.com/iKrut0nardo/Pamytniki) · [Открыть сайт ↗](https://ikrut0nardo.github.io/Pamytniki/) | Сайт мастерской «Память и К» в Кобрине: каталог памятников, материалы, услуги и контакты | HTML · CSS · JavaScript |
 | [booking_bot](https://github.com/iKrut0nardo/booking_bot) | Telegram-бот для записи клиентов на консультации и услуги | Python |
 | [Schedule](https://github.com/iKrut0nardo/Schedule) | iOS-приложение расписания для студентов БрГТУ. Work in progress | Swift |
 | [LOCcounter](https://github.com/iKrut0nardo/LOCcounter) | Репозиторий с C#-скриптами и утилитами | C# |
