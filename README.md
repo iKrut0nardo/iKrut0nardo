@@ -42,7 +42,7 @@
 
 ## Контакты
 
-- Telegram: [@sn0wroot](https://t.me/@sn0w
+- Telegram: [@sn0wroot](https://t.me/@sn0wroot
 - GitHub: [github.com/sn0wroot](https://github.com/sn0wroot)
 
 <div align="center"><sub>Открыт к интересным проектам и сотрудничеству.</sub></div>
