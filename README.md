@@ -43,6 +43,6 @@
 ## Контакты
 
 - Telegram: [@sn0wroot](https://t.me/sn0wroot
-- GitHub: [github.com/iKrut0nardo](https://github.com/iKrut0nardo)
+- GitHub: [github.com/sn0wroot](https://github.com/sn0wroot)
 
 <div align="center"><sub>Открыт к интересным проектам и сотрудничеству.</sub></div>
